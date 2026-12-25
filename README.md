@@ -3,6 +3,12 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PS2 US](https://img.shields.io/badge/Platform-PlayStation%202%20(US)-003791.svg)](README.md)
+[![Titles: SC1-SC4](https://img.shields.io/badge/Titles-SC1%20%C2%B7%20SC2%20%C2%B7%20SC3%20%C2%B7%20SC4-16A34A.svg)](#四作终版一览)
+[![Tools: 112 Final Scripts](https://img.shields.io/badge/Tools-112%20Final%20Scripts-2563EB.svg)](#跨代模块复用关系)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#合规与零游戏资源声明)
+
+![PS2 细胞分裂 1-4 工具链架构与核心技术参数总览](docs/architecture-overview.svg)
 
 本仓库整理并公开 PlayStation 2 美版《**细胞分裂**》（*Tom Clancy's Splinter Cell*）1～4 全系列简体中文化工程的**终版工具链源码与逆向技术文档**，涵盖 `SC1`（`SLUS-20652` v1.02 终版 `v005`）、`SC2`（`SLUS-20958` v1.02 终版 `v008`）、`SC3`（`SLUS-21137` 终版 `v006`）和 `SC4`（`SLUS-21356` 终版 `v014`），方便后来的人类开发者与 AI 助手理解 PS2 育碧上海 / 蒙特利尔引擎机制、复用工具与避免重复踩坑。
 

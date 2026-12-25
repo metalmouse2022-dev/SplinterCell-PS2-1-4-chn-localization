@@ -3,6 +3,12 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PS2 US](https://img.shields.io/badge/Platform-PlayStation%202%20(US)-003791.svg)](README.en.md)
+[![Titles: SC1-SC4](https://img.shields.io/badge/Titles-SC1%20%C2%B7%20SC2%20%C2%B7%20SC3%20%C2%B7%20SC4-16A34A.svg)](#overview-of-all-four-final-versions)
+[![Tools: 112 Final Scripts](https://img.shields.io/badge/Tools-112%20Final%20Scripts-2563EB.svg)](#cross-game-module-dependencies)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#compliance--zero-game-assets-statement)
+
+![PS2 Splinter Cell 1-4 Toolchain Architecture & Technical Overview](docs/architecture-overview.en.svg)
 
 This repository collects and publishes the **final-version tooling source code and reverse-engineering documentation** for Simplified Chinese localization of all four PlayStation 2 US *Tom Clancy's Splinter Cell* titles: `SC1` (`SLUS-20652` v1.02, final `v005`), `SC2` (`SLUS-20958` v1.02, final `v008`), `SC3` (`SLUS-21137`, final `v006`), and `SC4` (`SLUS-21356`, final `v014`). It is intended to help developers and AI assistants understand Ubisoft Shanghai / Montreal PS2 engine internals, reuse tools, and avoid reinventing the wheel.
 
