@@ -1,0 +1,14 @@
+# Core Python dependencies used across SC1–SC4 localization toolchains
+Pillow>=10.0
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8
+numba>=0.58
+pycdlib>=1.14
+
+# Optional external CLI tools (not installed via pip; configure via PATH or env vars):
+# - chdman (CHD -> ISO extraction; CHDMAN_EXE)
+# - 7z / 7-Zip (tight DEFLATE compression for SC2/SC3; SEVEN_ZIP_EXE)
+# - ffmpeg (audio/PCM resampling for movie subtitle transcription)
+# - whisper.cpp + ggml-medium-q5_0.bin (optional offline English ASR; SC_WHISPER_DIR)
+# - MIPS EE assembler (only needed when modifying *.S movie subtitle sources)
